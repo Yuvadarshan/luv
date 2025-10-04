@@ -139,7 +139,7 @@ const persistStepCompletion = (loanId: string, stepId: string, complete: boolean
   try {
     const map = getStepCompletionMap(loanId)
     map[stepId] = complete
-    localStorage.setItem(`luv-step-completion-${loanId}`, JSON.JSON.stringify(map))
+    localStorage.setItem(`luv-step-completion-${loanId}`, JSON.stringify(map))
   } catch {}
 }
 
