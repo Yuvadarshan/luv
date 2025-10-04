@@ -1,0 +1,16 @@
+[
+  {
+    "id": "Q1",
+    "loan_id": "L-78231",
+    "step_id": "photo_serial",
+    "message": "Please re-capture VIN close-up; previous unreadable",
+    "status": "OPEN"
+  },
+  {
+    "id": "Q2",
+    "loan_id": "L-78231",
+    "step_id": "photo_context",
+    "message": "Need wide shot from street side",
+    "status": "OPEN"
+  }
+]

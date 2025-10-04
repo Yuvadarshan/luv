@@ -1,0 +1,59 @@
+{
+  "id": "L-78231",
+  "amount": "₹12,00,000",
+  "asset": "Bike — Duke 390",
+  "beneficiary": "Rajesh Kumar",
+  "category": "PHYSICAL_ASSET",
+  "status": "pending_review",
+  "risk_score": 0.89,
+  "risk_level": "LOW RISK",
+  "submitted_at": "2024-01-15T10:30:00Z",
+  "due_date": "2024-01-22T23:59:59Z",
+  "media": [
+    {
+      "id": "front_view",
+      "type": "photo",
+      "url": "/placeholder.svg?height=300&width=400",
+      "timestamp": "2024-01-15T10:32:15Z",
+      "gps_verified": true
+    },
+    {
+      "id": "serial_number",
+      "type": "photo",
+      "url": "/placeholder.svg?height=300&width=400",
+      "timestamp": "2024-01-15T10:33:22Z",
+      "gps_verified": true,
+      "ocr_data": { "vin": "MD2A1DK390AB123456" }
+    },
+    {
+      "id": "context_view",
+      "type": "photo",
+      "url": "/placeholder.svg?height=300&width=400",
+      "timestamp": "2024-01-15T10:34:10Z",
+      "gps_verified": true
+    },
+    {
+      "id": "pan_video",
+      "type": "video",
+      "url": "/placeholder.svg?height=300&width=400",
+      "duration": 8,
+      "timestamp": "2024-01-15T10:35:45Z",
+      "motion_verified": true
+    }
+  ],
+  "ai_results": {
+    "object_detection": { "confidence": 0.95, "detected": "motorcycle" },
+    "serial_match": { "confidence": 0.92, "status": "verified" },
+    "geo_verification": { "status": "passed", "within_radius": true },
+    "time_verification": { "status": "passed", "within_window": true },
+    "tamper_check": { "status": "clean", "confidence": 0.98 },
+    "duplicate_check": { "status": "unique", "confidence": 0.99 }
+  },
+  "reason_chips": [
+    { "type": "success", "label": "ASSET_MATCH" },
+    { "type": "success", "label": "VIN_OK" },
+    { "type": "success", "label": "GEO_OK" },
+    { "type": "success", "label": "TIME_WINDOW_OK" },
+    { "type": "warning", "label": "LIGHTING_SUBOPTIMAL" }
+  ]
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "L-78231",
+    "beneficiary": "Rajesh Kumar",
+    "scheme": "NBCFDC",
+    "loanType": "Term Loan",
+    "category": "Physical Asset",
+    "sanctionedAmount": 1200000,
+    "amount": "₹12,00,000",
+    "verifiedInvoiceTotal": 300000,
+    "beneficiaryUtilizationAmount": 0,
+    "status": "pending_review",
+    "risk": "LOW",
+    "ai_score": 92,
+    "due": "2024-01-22",
+    "asset": "Bike — Duke 390",
+    "media": [
+      {
+        "type": "photo",
+        "url": "/duke-390-motorcycle-front-view.jpg",
+        "timestamp": "2024-01-20T10:30:00Z",
+        "gps_verified": true,
+        "motion_verified": true
+      }
+    ]
+  },
+  {
+    "id": "L-78232",
+    "beneficiary": "Priya Sharma",
+    "scheme": "NSFDC",
+    "loanType": "General Term Loan",
+    "category": "Home Repair",
+    "sanctionedAmount": 850000,
+    "amount": "₹8,50,000",
+    "verifiedInvoiceTotal": 150000,
+    "beneficiaryUtilizationAmount": 0,
+    "status": "pending_review",
+    "risk": "MEDIUM",
+    "ai_score": 78,
+    "due": "2024-01-20",
+    "asset": "Kitchen Renovation",
+    "media": [
+      {
+        "type": "photo",
+        "url": "/kitchen-renovation-before.png",
+        "timestamp": "2024-01-19T14:15:00Z",
+        "gps_verified": true,
+        "motion_verified": false
+      }
+    ]
+  },
+  {
+    "id": "L-78233",
+    "beneficiary": "Amit Singh",
+    "scheme": "NBCFDC",
+    "loanType": "Education Loan",
+    "category": "Education Fees",
+    "sanctionedAmount": 250000,
+    "amount": "₹2,50,000",
+    "verifiedInvoiceTotal": 50000,
+    "beneficiaryUtilizationAmount": 0,
+    "status": "approved",
+    "risk": "LOW",
+    "ai_score": 95,
+    "due": "2024-01-25",
+    "asset": "MBA Fees - IIM",
+    "media": [
+      {
+        "type": "document",
+        "url": "/mba-admission-letter.jpg",
+        "timestamp": "2024-01-18T09:00:00Z",
+        "gps_verified": true,
+        "motion_verified": true
+      }
+    ]
+  },
+  {
+    "id": "L-78234",
+    "beneficiary": "Sunita Devi",
+    "scheme": "NSKFDC",
+    "loanType": "Loans for Sanitation Equipment",
+    "category": "Physical Asset",
+    "sanctionedAmount": 1500000,
+    "amount": "₹15,00,000",
+    "verifiedInvoiceTotal": 0,
+    "beneficiaryUtilizationAmount": 0,
+    "status": "query_sent",
+    "risk": "HIGH",
+    "ai_score": 65,
+    "due": "2024-01-18",
+    "asset": "Tractor - Mahindra 575",
+    "media": [
+      {
+        "type": "photo",
+        "url": "/mahindra-tractor-in-field.jpg",
+        "timestamp": "2024-01-17T16:45:00Z",
+        "gps_verified": false,
+        "motion_verified": true
+      }
+    ]
+  }
+]

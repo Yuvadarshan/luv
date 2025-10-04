@@ -1,0 +1,25 @@
+[
+  {
+    "id": "PHYSICAL_ASSET",
+    "label": "Physical Asset",
+    "steps": [
+      { "id": "photo_front", "type": "photo", "prompt": "Front view of the asset" },
+      { "id": "photo_serial", "type": "photo", "prompt": "Serial/VIN close-up" },
+      { "id": "photo_context", "type": "photo", "prompt": "Asset in room/work site context" },
+      { "id": "video_pan", "type": "video", "duration": 8, "prompt": "Pan left→right" }
+    ],
+    "ai_checks": ["object", "serial_ocr", "geo_time", "tamper_duplicate"]
+  },
+  {
+    "id": "HOME_REPAIR",
+    "label": "Home Repair (Milestones)",
+    "steps": [
+      { "id": "baseline_set", "type": "photo_set", "count": 3, "prompt": "Take 3 baseline photos" },
+      { "id": "materials_invoice", "type": "doc", "accept": ["pdf", "jpg"], "prompt": "Upload materials invoice" },
+      { "id": "midwork_video", "type": "video", "duration": 8, "prompt": "Record mid-work video" },
+      { "id": "completion_set", "type": "photo_set", "count": 3, "prompt": "Take 3 completion photos" },
+      { "id": "final_bill", "type": "doc", "accept": ["pdf", "jpg"], "prompt": "Upload final bill" }
+    ],
+    "ai_checks": ["progress_semantic", "doc_ocr", "geo_time", "tamper_duplicate"]
+  }
+]

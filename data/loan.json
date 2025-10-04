@@ -1,0 +1,10 @@
+{
+  "loan_id": "L-78231",
+  "beneficiary": { "name": "Rajesh Kumar", "phone": "+91-98XXXXXXX" },
+  "address": "Ward 14, Village X, District Y",
+  "geofence_m": "300",
+  "category": "PHYSICAL_ASSET",
+  "expected_asset": "Motorcycle – Duke 390 ABS",
+  "proof_window_hours": 72,
+  "language_pref": "hi"
+}
